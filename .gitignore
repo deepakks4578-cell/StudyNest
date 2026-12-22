@@ -3,3 +3,4 @@ dist/
 server/.env
 server/data/
 *.tsbuildinfo
+*.tsbuildinfo
