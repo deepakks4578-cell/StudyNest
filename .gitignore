@@ -1,6 +1,7 @@
 node_modules/
 dist/
 server/.env
+server/serviceAccountKey.json
 server/data/
 *.tsbuildinfo
 *.tsbuildinfo
